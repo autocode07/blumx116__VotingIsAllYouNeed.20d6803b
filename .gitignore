@@ -1,0 +1,10 @@
+__pycache__
+./*/__pycache__
+.pytest_cache
+.coverage
+.vscode
+bin
+.idea
+docs/build
+*.egg-info
+*/.mypy_cache
