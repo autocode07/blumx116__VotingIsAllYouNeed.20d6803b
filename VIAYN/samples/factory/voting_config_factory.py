@@ -15,6 +15,7 @@ from VIAYN.samples.voting import (
     RecommendedVotingConfig)
 
 @unique
+@unique
 class VotingConfigEnum(Enum):
     simple = auto()
     suggested = auto()
