@@ -175,7 +175,7 @@ class SuggestedPayoutConfig(Generic[A, S], PayoutConfigBase[A, S]):
         mean: float = self._mean_loss_(all_losses)
         maximum: float = self._max_loss_(all_losses)
         return bet_amount_to_evaluate *\
-            (maximum - loss_to_evaluate) / (maximum - mean)
+            (maximum - loss_to_evaluate) / (mean - maximum)
 
     @staticmethod
     def _mean_loss_(
